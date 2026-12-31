@@ -1,0 +1,89 @@
+# 홈페이지에 보이는 최신 콘텐츠 목록
+# 새 영상·글이 나오면 맨 위에 한 줄 추가하고 맨 아래 줄을 지우면 됩니다.
+
+# 유튜브 '정보부장관 워니-오늘의 명언' 최신 쇼츠 (최신순)
+quotes:
+  - title: 같은 바다를 보고도 다른 생각을 하는 이유
+    who: 장자
+    id: zMRyMHBhIro
+    img: quote-1.jpg
+  - title: 남의 속도에 맞추느라 나를 잊고 있지는 않나요?
+    who: 버지니아 울프
+    id: DhqHENJ0UmM
+    img: quote-2.jpg
+  - title: 한 번의 붓질이 작품이 되기까지
+    who: 빈센트 반 고흐
+    id: rP3gHGBaq7o
+    img: quote-3.jpg
+  - title: 질문을 멈추지 마세요
+    who: 알베르트 아인슈타인
+    id: AwERr1VfQlw
+    img: quote-4.jpg
+  - title: 일은 눈에 보이는 사랑이다
+    who: 칼릴 지브란
+    id: bXW7a5Bc6Ws
+    img: quote-5.jpg
+  - title: 진짜 매력은 따뜻한 마음에서 시작됩니다
+    who: 제인 오스틴
+    id: vbQoV9IPMZo
+    img: quote-6.jpg
+
+# 티스토리 최근 건강 정보
+health:
+  - title: 눈꺼풀이 떨릴 때, 무엇을 살피고 언제 진료받아야 할까?
+    url: https://rorjrwjd.tistory.com/425
+    date: 2026.11.20
+  - title: 입안에 구내염이 생겼을 때, 어떻게 관리하고 언제 진료받아야 할까?
+    url: https://rorjrwjd.tistory.com/424
+    date: 2026.11.18
+  - title: 소변 색이 진할 때, 무엇을 살피고 언제 진료받아야 할까?
+    url: https://rorjrwjd.tistory.com/423
+    date: 2026.11.18
+
+# 티스토리 여행지 소개
+travel:
+  - title: 톤보리 리버크루즈! 배 타고 일본 오사카 도톤보리 관광지 여행하기
+    url: https://rorjrwjd.tistory.com/381
+    place: 일본 오사카
+  - title: 일본 오사카 관광지인 난바 야사카 신사! 일본 전설 속 사자머리를 만나다
+    url: https://rorjrwjd.tistory.com/380
+    place: 일본 오사카
+  - title: 자연의 생명을 보면서 걷기 좋은 유림공원
+    url: https://rorjrwjd.tistory.com/287
+    place: 대전
+
+# 유튜브 '세진이와 테진이' 최신 에피소드 (최신순)
+episodes:
+  - title: 소원 비는데 왜 간지럽혀
+    id: R_-UtBKnpa8
+    img: love-1.jpg
+  - title: 트리 꾸미려다 우리까지 장식 완료
+    part: 12편
+    id: ieAYmRO8zuU
+    img: love-2.jpg
+  - title: 얼어붙은 남친을 녹이는 방법
+    part: 11편
+    id: _7wM5QUH3Hc
+    img: love-3.jpg
+  - title: 피하면 따라오는 남친… 우산 때문 맞아
+    part: 10편
+    id: zX45nehjGfc
+    img: love-4.jpg
+  - title: 눈싸움 먼저 걸었다가 제대로 당한 남친
+    part: 9편
+    id: 7ekV-HcseMo
+    img: love-5.jpg
+  - title: 춤 알려준다더니… 왜 네가 당황해
+    part: 8편
+    id: u15QLLvA8II
+    img: love-6.jpg
+
+# '세진이와 테진이' 지난 이야기 (1~7편)
+past_episodes:
+  - 7편 · 잡으려던 건 모자였는데
+  - 6편 · 새침한 눈빛에 숨은 마음
+  - 5편 · 오리 인형은 내 거야!
+  - 4편 · 사진 찍을 때만 붙는 거야
+  - 3편 · 내 몫은 네가 먹어
+  - 2편 · 우산은 핑계였어
+  - 1편 · 누가 좋대 꼬리가 좋대
