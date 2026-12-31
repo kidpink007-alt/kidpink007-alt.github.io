@@ -1,0 +1,22 @@
+title: 정보부장관 워니
+description: 정보부장관 워니의 네이버 블로그(맛집 정보), 네이버 클립, 유튜브(오늘의 명언), 티스토리(건강·여행 정보)와 진돗개 커플 애니메이션 '세진이와 테진이'를 한곳에 모았습니다.
+url: "https://kidpink007-alt.github.io"
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+permalink: /news/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      theme: wonny
