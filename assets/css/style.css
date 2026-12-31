@@ -89,7 +89,7 @@ a:hover { opacity: .85; }
 .btn svg { width: 18px; height: 18px; }
 
 /* 채널 카드 */
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
 .card { display: flex; flex-direction: column; gap: 14px; padding: 28px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); border-top: 6px solid var(--card-color, var(--accent)); }
 .card .kicker { margin: 0; font-size: 14px; font-weight: 700; color: var(--card-ink, var(--accent)); }
 .card h3 { margin: 0; font-size: 22px; font-weight: 900; line-height: 1.4; }
