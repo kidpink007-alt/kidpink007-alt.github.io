@@ -1,0 +1,37 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <link>{{ site.url }}/</link>
+    <description>{{ site.description | xml_escape }}</description>
+    <language>ko</language>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+    <atom:link href="{{ site.url }}/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>정보부장관 워니 | 맛집·명언·건강·여행 정보 채널 모음</title>
+      <link>{{ site.url }}/</link>
+      <guid isPermaLink="true">{{ site.url }}/</guid>
+      <description>정보부장관 워니의 네이버 블로그, 네이버 클립, 유튜브, 티스토리를 한곳에 모았습니다.</description>
+      <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
+    </item>
+    <item>
+      <title>세진이와 테진이 | 진돗개 커플 사랑이야기</title>
+      <link>{{ site.url }}/love/</link>
+      <guid isPermaLink="true">{{ site.url }}/love/</guid>
+      <description>새침한 세진이와 장난꾸러기 테진이의 티격태격 사랑이야기를 담은 3D 애니메이션 쇼츠.</description>
+      <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
+    </item>
+    {%- for post in site.posts limit: 20 %}
+    <item>
+      <title>{{ post.title | xml_escape }}</title>
+      <link>{{ post.url | absolute_url }}</link>
+      <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
+      <description>{{ post.description | default: post.excerpt | strip_html | strip_newlines | xml_escape }}</description>
+      <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+    </item>
+    {%- endfor %}
+  </channel>
+</rss>
