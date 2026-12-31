@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="section">
+  <div class="wrap narrow">
+    <p class="post-meta"><a href="{{ '/news/' | relative_url }}">소식</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time></p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <div class="post-body">
+      {{ content }}
+    </div>
+    <p class="post-back"><a href="{{ '/news/' | relative_url }}">← 소식 목록으로</a></p>
+  </div>
+</article>

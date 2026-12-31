@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- assign page_title = page.title | default: site.title -%}
+{%- assign page_desc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 -%}
+{%- assign page_image = page.image | default: "/assets/img/wonny-banner.jpg" | absolute_url -%}
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ page_desc }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ page_desc }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ page_image }}">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="1EXPlM_-owjuprxh5TT_C68C1XEo_i2xEddBUX0ysso">
+<meta name="naver-site-verification" content="8aa8477d9cd28a4e88a682664b0a8d0db32d02c6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% feed_meta %}
+{%- if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "정보부장관 워니",
+  "url": "{{ site.url }}/",
+  "description": "{{ site.description }}",
+  "publisher": {
+    "@type": "Person",
+    "name": "정보부장관 워니",
+    "sameAs": [
+      "https://blog.naver.com/devill11",
+      "https://clip.naver.com/@one1ny",
+      "https://www.youtube.com/@%EC%A0%95%EB%B3%B4%EB%B6%80%EC%9E%A5%EA%B4%80%EC%9B%8C%EB%8B%88",
+      "https://rorjrwjd.tistory.com/",
+      "https://www.youtube.com/@sejintaejin_love",
+      "https://www.instagram.com/kyungwon_wonny/"
+    ]
+  }
+}
+</script>
+{%- endif %}
+</head>
+<body class="theme-{{ page.theme | default: 'wonny' }}">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="dot" aria-hidden="true"></span>정보부장관 워니</a>
+    <nav aria-label="주요 메뉴" class="main-nav">
+      <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>홈</a>
+      <a href="{{ '/love/' | relative_url }}"{% if page.url == "/love/" %} aria-current="page"{% endif %}>세진이와 테진이</a>
+      <a href="{{ '/news/' | relative_url }}"{% if page.url contains "/news/" %} aria-current="page"{% endif %}>소식</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+{{ content }}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-col">
+      <p class="footer-title"><span class="dot" aria-hidden="true"></span>정보부장관 워니</p>
+      <nav aria-label="정보부장관 워니 채널" class="footer-links">
+        <a href="https://blog.naver.com/devill11">네이버 블로그</a>
+        <a href="https://clip.naver.com/@one1ny">네이버 클립</a>
+        <a href="https://www.youtube.com/@%EC%A0%95%EB%B3%B4%EB%B6%80%EC%9E%A5%EA%B4%80%EC%9B%8C%EB%8B%88">유튜브</a>
+        <a href="https://rorjrwjd.tistory.com/">티스토리</a>
+      </nav>
+    </div>
+    <div class="footer-col">
+      <p class="footer-title">세진이와 테진이</p>
+      <nav aria-label="세진이와 테진이 채널" class="footer-links">
+        <a href="https://www.youtube.com/@sejintaejin_love">유튜브</a>
+        <a href="https://www.instagram.com/kyungwon_wonny/">인스타그램</a>
+      </nav>
+    </div>
+    <p class="footer-note">블로그의 건강 정보는 일반적인 안내이며, 개인의 진단과 치료는 의료진과 상담하세요.</p>
+  </div>
+</footer>
+
+</body>
+</html>
