@@ -1,0 +1,105 @@
+---
+layout: default
+title: 세진이와 테진이 | 진돗개 커플 사랑이야기 · 정보부장관 워니
+description: 새침한 세진이와 장난꾸러기 테진이의 티격태격 사랑이야기. 두 진돗개 커플의 연애 일상을 담은 3D 애니메이션 쇼츠를 유튜브와 인스타그램에서 만나 보세요.
+image: /assets/img/love-2.jpg
+theme: love
+---
+{%- assign arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>' -%}
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="badge">정보부장관 워니가 만드는 사랑이야기</p>
+      <h1>티격태격해도<br>결국 손잡는,<br><em>세진이와 테진이</em></h1>
+      <p class="hero-lead">새침한 세진이와 장난꾸러기 테진이의 티격태격 사랑이야기. 우산 데이트, 눈싸움, 크리스마스 트리 꾸미기처럼 소소한 순간에 찾아오는 설렘을 3D 애니메이션 쇼츠로 담았어요.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://www.youtube.com/@sejintaejin_love">유튜브에서 보기 {{ arrow }}</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/kyungwon_wonny/">인스타그램 @kyungwon_wonny</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-stack">
+        <img src="{{ '/assets/img/love-4.jpg' | relative_url }}" width="204" height="309" alt="하트 문 앞에 선 세진이와 테진이">
+        <img src="{{ '/assets/img/love-2.jpg' | relative_url }}" width="204" height="309" alt="크리스마스 장식 하트 문 앞의 세진이와 테진이">
+        <img src="{{ '/assets/img/love-6.jpg' | relative_url }}" width="204" height="309" alt="하트 앞에서 윙크하는 세진이와 웃는 테진이">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="characters">
+  <div class="wrap">
+    <div class="section-head"><div><h2>두 주인공</h2></div></div>
+    <div class="duo">
+      <article class="card" style="--card-color: #FF9DB8; --card-ink: #B83763">
+        <p class="kicker">새침한 진돗개</p>
+        <h3>세진이</h3>
+        <p class="desc">새침한 매력의 진돗개. 테진이와 티격태격하면서도 소소한 순간마다 설렘을 느껴요.</p>
+      </article>
+      <article class="card" style="--card-color: #7CC3EA; --card-ink: #22668C">
+        <p class="kicker">장난꾸러기 진돗개</p>
+        <h3>테진이</h3>
+        <p class="desc">장난꾸러기 진돗개. 세진이에게 장난을 걸다가도 결국 다정하게 손을 잡아요.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="episodes">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>최근 에피소드</h2>
+        <p>짧지만 설레는 진돗개 커플의 하루</p>
+      </div>
+      <a class="more" href="https://www.youtube.com/@sejintaejin_love/shorts">유튜브에서 더 보기 ›</a>
+    </div>
+    <div class="thumbs">
+      {%- for ep in site.data.channels.episodes %}
+      <a class="thumb" href="https://www.youtube.com/shorts/{{ ep.id }}">
+        <img src="{{ '/assets/img/' | append: ep.img | relative_url }}" width="204" height="309" alt="'{{ ep.title }}' 에피소드 썸네일" loading="lazy">
+        <span>{{ ep.title }}{% if ep.part %}<small>{{ ep.part }}</small>{% endif %}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="past">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>지난 이야기</h2>
+        <p>처음부터 보면 더 설레는 두 커플의 이야기</p>
+      </div>
+      <a class="more" href="https://www.youtube.com/@sejintaejin_love/shorts">전체 에피소드 보기 ›</a>
+    </div>
+    <ol class="past">
+      {%- for t in site.data.channels.past_episodes %}
+      <li>{{ t }}</li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section-alt" id="follow">
+  <div class="wrap">
+    <div class="section-head"><div><h2>어디서 볼 수 있나요?</h2></div></div>
+    <div class="cards">
+      <article class="card" style="--card-color: #B83763">
+        <p class="kicker">유튜브</p>
+        <h3>세진이와 테진이</h3>
+        <p class="desc">진돗개 커플 사랑이야기 3D 애니메이션 쇼츠가 올라와요. 구독하고 두 커플의 다음 이야기를 가장 먼저 만나 보세요.</p>
+        <a class="go" href="https://www.youtube.com/@sejintaejin_love">채널 구독하기 {{ arrow }}</a>
+      </article>
+      <article class="card" style="--card-color: #7CC3EA; --card-ink: #22668C">
+        <p class="kicker">인스타그램</p>
+        <h3>@kyungwon_wonny</h3>
+        <p class="desc">인스타그램에서도 세진이와 테진이의 이야기를 만날 수 있어요.</p>
+        <a class="go" href="https://www.instagram.com/kyungwon_wonny/">인스타그램 팔로우 {{ arrow }}</a>
+      </article>
+    </div>
+    <p style="margin-top: 40px"><a href="{{ '/' | relative_url }}">← 정보부장관 워니 홈으로</a></p>
+  </div>
+</section>
